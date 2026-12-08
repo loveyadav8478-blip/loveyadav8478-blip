@@ -124,12 +124,12 @@ A personal finance / fintech assistant project — currently under active develo
 #### 🔀 Pull Requests
 
 <!--PR_START-->
-**16** PRs &nbsp;|&nbsp; 🟣 **13** merged &nbsp;|&nbsp; 🟢 **1** open &nbsp;|&nbsp; 🔴 **2** closed
+**16** PRs &nbsp;|&nbsp; 🟣 **14** merged &nbsp;|&nbsp; 🟢 **0** open &nbsp;|&nbsp; 🔴 **2** closed
 
 | Repository | Pull Request | Status | Updated |
 |---|---|---|---|
+| [Atongers/ScoutLens](https://github.com/Atongers/ScoutLens) | [#39 feat(docker): add multi-stage Dockerfiles and docker-compose setup](https://github.com/Atongers/ScoutLens/pull/39) | 🟣 Merged | 08 Dec 2026 |
 | [dmitriy-iliyov/spring-transactional-outbox](https://github.com/dmitriy-iliyov/spring-transactional-outbox) | [#94 chore(bump bucket4j to 8.23.0)](https://github.com/dmitriy-iliyov/spring-transactional-outbox/pull/94) | 🟣 Merged | 07 Dec 2026 |
-| [Atongers/ScoutLens](https://github.com/Atongers/ScoutLens) | [#39 feat(docker): add multi-stage Dockerfiles and docker-compose setup](https://github.com/Atongers/ScoutLens/pull/39) | 🟢 Open | 07 Dec 2026 |
 | [Tugamer89/autogex](https://github.com/Tugamer89/autogex) | [#258 Implement language equivalence check in AutomataOperations and AutoGex](https://github.com/Tugamer89/autogex/pull/258) | 🟣 Merged | 26 Nov 2026 |
 | [higher-kinded-j/higher-kinded-j](https://github.com/higher-kinded-j/higher-kinded-j) | [#1308 refactor: read AuditLogWriter time from an injected TimeSource](https://github.com/higher-kinded-j/higher-kinded-j/pull/1308) | 🟣 Merged | 27 Oct 2026 |
 | [higher-kinded-j/higher-kinded-j](https://github.com/higher-kinded-j/higher-kinded-j) | [#1205    docs: add WriterT to transformer overview and Supported Types](https://github.com/higher-kinded-j/higher-kinded-j/pull/1205) | 🟣 Merged | 22 Oct 2026 |
