@@ -124,11 +124,12 @@ A personal finance / fintech assistant project — currently under active develo
 #### 🔀 Pull Requests
 
 <!--PR_START-->
-**15** PRs &nbsp;|&nbsp; 🟣 **12** merged &nbsp;|&nbsp; 🟢 **1** open &nbsp;|&nbsp; 🔴 **2** closed
+**16** PRs &nbsp;|&nbsp; 🟣 **13** merged &nbsp;|&nbsp; 🟢 **1** open &nbsp;|&nbsp; 🔴 **2** closed
 
 | Repository | Pull Request | Status | Updated |
 |---|---|---|---|
-| [dmitriy-iliyov/spring-transactional-outbox](https://github.com/dmitriy-iliyov/spring-transactional-outbox) | [#94 chore(bump bucket4j to 8.23.0)](https://github.com/dmitriy-iliyov/spring-transactional-outbox/pull/94) | 🟢 Open | 05 Dec 2026 |
+| [dmitriy-iliyov/spring-transactional-outbox](https://github.com/dmitriy-iliyov/spring-transactional-outbox) | [#94 chore(bump bucket4j to 8.23.0)](https://github.com/dmitriy-iliyov/spring-transactional-outbox/pull/94) | 🟣 Merged | 07 Dec 2026 |
+| [Atongers/ScoutLens](https://github.com/Atongers/ScoutLens) | [#39 feat(docker): add multi-stage Dockerfiles and docker-compose setup](https://github.com/Atongers/ScoutLens/pull/39) | 🟢 Open | 07 Dec 2026 |
 | [Tugamer89/autogex](https://github.com/Tugamer89/autogex) | [#258 Implement language equivalence check in AutomataOperations and AutoGex](https://github.com/Tugamer89/autogex/pull/258) | 🟣 Merged | 26 Nov 2026 |
 | [higher-kinded-j/higher-kinded-j](https://github.com/higher-kinded-j/higher-kinded-j) | [#1308 refactor: read AuditLogWriter time from an injected TimeSource](https://github.com/higher-kinded-j/higher-kinded-j/pull/1308) | 🟣 Merged | 27 Oct 2026 |
 | [higher-kinded-j/higher-kinded-j](https://github.com/higher-kinded-j/higher-kinded-j) | [#1205    docs: add WriterT to transformer overview and Supported Types](https://github.com/higher-kinded-j/higher-kinded-j/pull/1205) | 🟣 Merged | 22 Oct 2026 |
@@ -137,7 +138,6 @@ A personal finance / fintech assistant project — currently under active develo
 | [loveyadav8478-blip/Spill-Detection](https://github.com/loveyadav8478-blip/Spill-Detection) | [#11 Fixed the ais module and updated main as well and added db. If someth…](https://github.com/loveyadav8478-blip/Spill-Detection/pull/11) | 🟣 Merged | 24 Aug 2026 |
 | [loveyadav8478-blip/Spill-Detection](https://github.com/loveyadav8478-blip/Spill-Detection) | [#6 Merge kaushlendra_codes to main: Add hindcasting services and update schemas](https://github.com/loveyadav8478-blip/Spill-Detection/pull/6) | 🟣 Merged | 24 Aug 2026 |
 | [loveyadav8478-blip/Spill-Detection](https://github.com/loveyadav8478-blip/Spill-Detection) | [#7 Pr 6](https://github.com/loveyadav8478-blip/Spill-Detection/pull/7) | 🟣 Merged | 24 Aug 2026 |
-| [loveyadav8478-blip/Spill-Detection](https://github.com/loveyadav8478-blip/Spill-Detection) | [#3 Kaushlendra codes makes some changes in data/schema.py](https://github.com/loveyadav8478-blip/Spill-Detection/pull/3) | 🟣 Merged | 23 Aug 2026 |
 <!--PR_END-->
 
 <div align="center">
