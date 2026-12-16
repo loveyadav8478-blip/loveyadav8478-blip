@@ -124,10 +124,11 @@ A personal finance / fintech assistant project — currently under active develo
 #### 🔀 Pull Requests
 
 <!--PR_START-->
-**17** PRs &nbsp;|&nbsp; 🟣 **15** merged &nbsp;|&nbsp; 🟢 **0** open &nbsp;|&nbsp; 🔴 **2** closed
+**18** PRs &nbsp;|&nbsp; 🟣 **15** merged &nbsp;|&nbsp; 🟢 **1** open &nbsp;|&nbsp; 🔴 **2** closed
 
 | Repository | Pull Request | Status | Updated |
 |---|---|---|---|
+| [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) | [#33 feat(payment demo serves settled and declined fixtures)](https://github.com/Vicente-MD/jev-resilience/pull/33) | 🟢 Open | 16 Dec 2026 |
 | [Dash10107/dsa-cheatsheet](https://github.com/Dash10107/dsa-cheatsheet) | [#105 test(python): add tests for backtracking template](https://github.com/Dash10107/dsa-cheatsheet/pull/105) | 🟣 Merged | 10 Dec 2026 |
 | [Atongers/ScoutLens](https://github.com/Atongers/ScoutLens) | [#39 feat(docker): add multi-stage Dockerfiles and docker-compose setup](https://github.com/Atongers/ScoutLens/pull/39) | 🟣 Merged | 08 Dec 2026 |
 | [dmitriy-iliyov/spring-transactional-outbox](https://github.com/dmitriy-iliyov/spring-transactional-outbox) | [#94 chore(bump bucket4j to 8.23.0)](https://github.com/dmitriy-iliyov/spring-transactional-outbox/pull/94) | 🟣 Merged | 07 Dec 2026 |
@@ -137,7 +138,6 @@ A personal finance / fintech assistant project — currently under active develo
 | [loveyadav8478-blip/Spill-Detection](https://github.com/loveyadav8478-blip/Spill-Detection) | [#15 Finalized the full pipline error.](https://github.com/loveyadav8478-blip/Spill-Detection/pull/15) | 🟣 Merged | 25 Aug 2026 |
 | [loveyadav8478-blip/Spill-Detection](https://github.com/loveyadav8478-blip/Spill-Detection) | [#13 Detection module done.](https://github.com/loveyadav8478-blip/Spill-Detection/pull/13) | 🟣 Merged | 25 Aug 2026 |
 | [loveyadav8478-blip/Spill-Detection](https://github.com/loveyadav8478-blip/Spill-Detection) | [#11 Fixed the ais module and updated main as well and added db. If someth…](https://github.com/loveyadav8478-blip/Spill-Detection/pull/11) | 🟣 Merged | 24 Aug 2026 |
-| [loveyadav8478-blip/Spill-Detection](https://github.com/loveyadav8478-blip/Spill-Detection) | [#6 Merge kaushlendra_codes to main: Add hindcasting services and update schemas](https://github.com/loveyadav8478-blip/Spill-Detection/pull/6) | 🟣 Merged | 24 Aug 2026 |
 <!--PR_END-->
 
 <div align="center">
