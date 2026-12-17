@@ -124,11 +124,11 @@ A personal finance / fintech assistant project — currently under active develo
 #### 🔀 Pull Requests
 
 <!--PR_START-->
-**18** PRs &nbsp;|&nbsp; 🟣 **15** merged &nbsp;|&nbsp; 🟢 **1** open &nbsp;|&nbsp; 🔴 **2** closed
+**18** PRs &nbsp;|&nbsp; 🟣 **16** merged &nbsp;|&nbsp; 🟢 **0** open &nbsp;|&nbsp; 🔴 **2** closed
 
 | Repository | Pull Request | Status | Updated |
 |---|---|---|---|
-| [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) | [#33 feat(payment demo serves settled and declined fixtures)](https://github.com/Vicente-MD/jev-resilience/pull/33) | 🟢 Open | 17 Dec 2026 |
+| [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) | [#33 feat(payment demo serves settled and declined fixtures)](https://github.com/Vicente-MD/jev-resilience/pull/33) | 🟣 Merged | 17 Dec 2026 |
 | [Dash10107/dsa-cheatsheet](https://github.com/Dash10107/dsa-cheatsheet) | [#105 test(python): add tests for backtracking template](https://github.com/Dash10107/dsa-cheatsheet/pull/105) | 🟣 Merged | 10 Dec 2026 |
 | [Atongers/ScoutLens](https://github.com/Atongers/ScoutLens) | [#39 feat(docker): add multi-stage Dockerfiles and docker-compose setup](https://github.com/Atongers/ScoutLens/pull/39) | 🟣 Merged | 08 Dec 2026 |
 | [dmitriy-iliyov/spring-transactional-outbox](https://github.com/dmitriy-iliyov/spring-transactional-outbox) | [#94 chore(bump bucket4j to 8.23.0)](https://github.com/dmitriy-iliyov/spring-transactional-outbox/pull/94) | 🟣 Merged | 07 Dec 2026 |
