@@ -124,13 +124,13 @@ A personal finance / fintech assistant project — currently under active develo
 #### 🔀 Pull Requests
 
 <!--PR_START-->
-**21** PRs &nbsp;|&nbsp; 🟣 **16** merged &nbsp;|&nbsp; 🟢 **2** open &nbsp;|&nbsp; 🔴 **3** closed
+**21** PRs &nbsp;|&nbsp; 🟣 **18** merged &nbsp;|&nbsp; 🟢 **0** open &nbsp;|&nbsp; 🔴 **3** closed
 
 | Repository | Pull Request | Status | Updated |
 |---|---|---|---|
-| [hayoguyshehe/kanso-cast](https://github.com/hayoguyshehe/kanso-cast) | [#12 chore(ci): upgrade GitHub Actions to Node 24-native versions](https://github.com/hayoguyshehe/kanso-cast/pull/12) | 🟢 Open | 21 Dec 2026 |
+| [hayoguyshehe/kanso-cast](https://github.com/hayoguyshehe/kanso-cast) | [#12 chore(ci): upgrade GitHub Actions to Node 24-native versions](https://github.com/hayoguyshehe/kanso-cast/pull/12) | 🟣 Merged | 22 Dec 2026 |
+| [nikz055/Tax-Saathi](https://github.com/nikz055/Tax-Saathi) | [#2 Add the start.sh for macOs and Linux](https://github.com/nikz055/Tax-Saathi/pull/2) | 🟣 Merged | 22 Dec 2026 |
 | [loveyadav8478-blip/kanso-cast](https://github.com/loveyadav8478-blip/kanso-cast) | [#1 fix: Node versioning](https://github.com/loveyadav8478-blip/kanso-cast/pull/1) | 🔴 Closed | 21 Dec 2026 |
-| [nikz055/Tax-Saathi](https://github.com/nikz055/Tax-Saathi) | [#2 Add the start.sh for macOs and Linux](https://github.com/nikz055/Tax-Saathi/pull/2) | 🟢 Open | 21 Dec 2026 |
 | [Vicente-MD/jev-resilience](https://github.com/Vicente-MD/jev-resilience) | [#33 feat(payment demo serves settled and declined fixtures)](https://github.com/Vicente-MD/jev-resilience/pull/33) | 🟣 Merged | 17 Dec 2026 |
 | [Dash10107/dsa-cheatsheet](https://github.com/Dash10107/dsa-cheatsheet) | [#105 test(python): add tests for backtracking template](https://github.com/Dash10107/dsa-cheatsheet/pull/105) | 🟣 Merged | 10 Dec 2026 |
 | [Atongers/ScoutLens](https://github.com/Atongers/ScoutLens) | [#39 feat(docker): add multi-stage Dockerfiles and docker-compose setup](https://github.com/Atongers/ScoutLens/pull/39) | 🟣 Merged | 08 Dec 2026 |
