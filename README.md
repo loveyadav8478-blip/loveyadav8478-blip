@@ -124,10 +124,11 @@ A personal finance / fintech assistant project — currently under active develo
 #### 🔀 Pull Requests
 
 <!--PR_START-->
-**21** PRs &nbsp;|&nbsp; 🟣 **18** merged &nbsp;|&nbsp; 🟢 **0** open &nbsp;|&nbsp; 🔴 **3** closed
+**22** PRs &nbsp;|&nbsp; 🟣 **18** merged &nbsp;|&nbsp; 🟢 **1** open &nbsp;|&nbsp; 🔴 **3** closed
 
 | Repository | Pull Request | Status | Updated |
 |---|---|---|---|
+| [Kuldeeep18/Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence) | [#145 fix(chat): validate JSON payload type, non-empty message, and max length](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/145) | 🟢 Open | 23 Dec 2026 |
 | [hayoguyshehe/kanso-cast](https://github.com/hayoguyshehe/kanso-cast) | [#12 chore(ci): upgrade GitHub Actions to Node 24-native versions](https://github.com/hayoguyshehe/kanso-cast/pull/12) | 🟣 Merged | 22 Dec 2026 |
 | [nikz055/Tax-Saathi](https://github.com/nikz055/Tax-Saathi) | [#2 Add the start.sh for macOs and Linux](https://github.com/nikz055/Tax-Saathi/pull/2) | 🟣 Merged | 22 Dec 2026 |
 | [loveyadav8478-blip/kanso-cast](https://github.com/loveyadav8478-blip/kanso-cast) | [#1 fix: Node versioning](https://github.com/loveyadav8478-blip/kanso-cast/pull/1) | 🔴 Closed | 21 Dec 2026 |
@@ -137,7 +138,6 @@ A personal finance / fintech assistant project — currently under active develo
 | [dmitriy-iliyov/spring-transactional-outbox](https://github.com/dmitriy-iliyov/spring-transactional-outbox) | [#94 chore(bump bucket4j to 8.23.0)](https://github.com/dmitriy-iliyov/spring-transactional-outbox/pull/94) | 🟣 Merged | 07 Dec 2026 |
 | [Tugamer89/autogex](https://github.com/Tugamer89/autogex) | [#258 Implement language equivalence check in AutomataOperations and AutoGex](https://github.com/Tugamer89/autogex/pull/258) | 🟣 Merged | 26 Nov 2026 |
 | [higher-kinded-j/higher-kinded-j](https://github.com/higher-kinded-j/higher-kinded-j) | [#1308 refactor: read AuditLogWriter time from an injected TimeSource](https://github.com/higher-kinded-j/higher-kinded-j/pull/1308) | 🟣 Merged | 27 Oct 2026 |
-| [higher-kinded-j/higher-kinded-j](https://github.com/higher-kinded-j/higher-kinded-j) | [#1205    docs: add WriterT to transformer overview and Supported Types](https://github.com/higher-kinded-j/higher-kinded-j/pull/1205) | 🟣 Merged | 22 Oct 2026 |
 <!--PR_END-->
 
 <div align="center">
