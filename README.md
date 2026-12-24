@@ -124,11 +124,11 @@ A personal finance / fintech assistant project — currently under active develo
 #### 🔀 Pull Requests
 
 <!--PR_START-->
-**22** PRs &nbsp;|&nbsp; 🟣 **18** merged &nbsp;|&nbsp; 🟢 **1** open &nbsp;|&nbsp; 🔴 **3** closed
+**22** PRs &nbsp;|&nbsp; 🟣 **19** merged &nbsp;|&nbsp; 🟢 **0** open &nbsp;|&nbsp; 🔴 **3** closed
 
 | Repository | Pull Request | Status | Updated |
 |---|---|---|---|
-| [Kuldeeep18/Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence) | [#145 fix(chat): validate JSON payload type, non-empty message, and max length](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/145) | 🟢 Open | 23 Dec 2026 |
+| [Kuldeeep18/Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence) | [#145 fix(chat): validate JSON payload type, non-empty message, and max length](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/145) | 🟣 Merged | 24 Dec 2026 |
 | [hayoguyshehe/kanso-cast](https://github.com/hayoguyshehe/kanso-cast) | [#12 chore(ci): upgrade GitHub Actions to Node 24-native versions](https://github.com/hayoguyshehe/kanso-cast/pull/12) | 🟣 Merged | 22 Dec 2026 |
 | [nikz055/Tax-Saathi](https://github.com/nikz055/Tax-Saathi) | [#2 Add the start.sh for macOs and Linux](https://github.com/nikz055/Tax-Saathi/pull/2) | 🟣 Merged | 22 Dec 2026 |
 | [loveyadav8478-blip/kanso-cast](https://github.com/loveyadav8478-blip/kanso-cast) | [#1 fix: Node versioning](https://github.com/loveyadav8478-blip/kanso-cast/pull/1) | 🔴 Closed | 21 Dec 2026 |
