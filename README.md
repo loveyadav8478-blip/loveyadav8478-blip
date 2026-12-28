@@ -124,12 +124,12 @@ A personal finance / fintech assistant project — currently under active develo
 #### 🔀 Pull Requests
 
 <!--PR_START-->
-**24** PRs &nbsp;|&nbsp; 🟣 **19** merged &nbsp;|&nbsp; 🟢 **2** open &nbsp;|&nbsp; 🔴 **3** closed
+**24** PRs &nbsp;|&nbsp; 🟣 **20** merged &nbsp;|&nbsp; 🟢 **1** open &nbsp;|&nbsp; 🔴 **3** closed
 
 | Repository | Pull Request | Status | Updated |
 |---|---|---|---|
-| [Kuldeeep18/Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence) | [#185 Fix premium expiry enforcement and ad bypasses](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/185) | 🟢 Open | 27 Dec 2026 |
-| [KHolodilin/spring-transactional-outbox-kafka](https://github.com/KHolodilin/spring-transactional-outbox-kafka) | [#99 Test/order rollback retry 96](https://github.com/KHolodilin/spring-transactional-outbox-kafka/pull/99) | 🟢 Open | 26 Dec 2026 |
+| [Kuldeeep18/Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence) | [#185 Fix premium expiry enforcement and ad bypasses](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/185) | 🟣 Merged | 28 Dec 2026 |
+| [KHolodilin/spring-transactional-outbox-kafka](https://github.com/KHolodilin/spring-transactional-outbox-kafka) | [#99 Test/order rollback retry 96](https://github.com/KHolodilin/spring-transactional-outbox-kafka/pull/99) | 🟢 Open | 28 Dec 2026 |
 | [Kuldeeep18/Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence) | [#145 fix(chat): validate JSON payload type, non-empty message, and max length](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/145) | 🟣 Merged | 24 Dec 2026 |
 | [hayoguyshehe/kanso-cast](https://github.com/hayoguyshehe/kanso-cast) | [#12 chore(ci): upgrade GitHub Actions to Node 24-native versions](https://github.com/hayoguyshehe/kanso-cast/pull/12) | 🟣 Merged | 22 Dec 2026 |
 | [nikz055/Tax-Saathi](https://github.com/nikz055/Tax-Saathi) | [#2 Add the start.sh for macOs and Linux](https://github.com/nikz055/Tax-Saathi/pull/2) | 🟣 Merged | 22 Dec 2026 |
