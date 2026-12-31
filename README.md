@@ -128,7 +128,7 @@ A personal finance / fintech assistant project — currently under active develo
 
 | Repository | Pull Request | Status | Updated |
 |---|---|---|---|
-| [Kuldeeep18/Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence) | [#249 Fix ads interstitial access guards](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/249) | 🟢 Open | 30 Dec 2026 |
+| [Kuldeeep18/Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence) | [#249 Fix ads interstitial access guards](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/249) | 🟢 Open | 31 Dec 2026 |
 | [KHolodilin/spring-transactional-outbox-kafka](https://github.com/KHolodilin/spring-transactional-outbox-kafka) | [#99 Test/order rollback retry 96](https://github.com/KHolodilin/spring-transactional-outbox-kafka/pull/99) | 🟣 Merged | 29 Dec 2026 |
 | [Kuldeeep18/Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence) | [#185 Fix premium expiry enforcement and ad bypasses](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/185) | 🟣 Merged | 28 Dec 2026 |
 | [Kuldeeep18/Smart-Link-Intelligence](https://github.com/Kuldeeep18/Smart-Link-Intelligence) | [#145 fix(chat): validate JSON payload type, non-empty message, and max length](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/145) | 🟣 Merged | 24 Dec 2026 |
